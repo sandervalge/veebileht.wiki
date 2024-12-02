@@ -1,3 +1,4 @@
 # Wiki
 Siin on veebilehe projekti wiki lehekülg. 
-Lisame siia detailsema info projekti kohta.
+
+Veebilehekülg koosneb ühest pealehest, mis on kujundatud oma css failiga ning pealehelt saab ligi kümnele vaheleheküljele, millel on ühine css fail. 
